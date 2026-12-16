@@ -155,7 +155,7 @@ def render(d):
     b = f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="6" fill="{BG}" stroke="{LINE}"/>'
     for x, y, dx, dy in [(14, 14, 1, 1), (W-14, 14, -1, 1), (14, H-14, 1, -1), (W-14, H-14, -1, -1)]:
         b += f'<path d="M{x} {y+dy*14}V{y}H{x+dx*14}" fill="none" stroke="{MUT2}" stroke-width="1.5"/>'
-    b += t(40, 48, f'<tspan fill="{ACC}">04</tspan>  /  TELEMETRY', 12, MUT, 600, ls=2.5)
+    b += t(40, 48, f'<tspan fill="{ACC}">02</tspan>  /  TELEMETRY', 12, MUT, 600, ls=2.5)
     status = f"LIVE  ·  SYNCED {d['synced']}" if live else "AWAITING FIRST SYNC"
     b += f'<rect class="blink" x="{W-40-len(status)*9.4-16}" y="40" width="8" height="8" fill="{ACC}"/>'
     b += t(W-40, 48, status, 12, MUT, 400, "end", 2)

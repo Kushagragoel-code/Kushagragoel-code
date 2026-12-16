@@ -1,4 +1,4 @@
-<img src="./hero.svg" alt="Kushagra Goel. Full stack developer building web apps end to end. Core: MERN. Data: Python, Pandas, NumPy. Focus: DSA and competitive programming." width="100%"/>
+<img src="./hero.svg" alt="Kushagra Goel. Full stack developer and competitive programmer." width="100%"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kushagra-goel-954a46380/">LinkedIn</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="mailto:kushagragoelgg2006@gmail.com">Email</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://www.codechef.com/users/kushagra_goel0">CodeChef</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://codeforces.com/profile/Kushagra_goel">Codeforces</a>
@@ -6,15 +6,7 @@
 
 <br/>
 
-<img src="./terminal.svg" alt="Terminal running neofetch for Kushagra Goel. Role: Full Stack Developer. Stack: MongoDB, Express, React, Node.js. Languages: JavaScript, Python. Data: Pandas, NumPy. 600+ DSA problems solved. CodeChef 2 star. Codeforces: Kushagra_goel. Tools: Git, GitHub." width="100%"/>
-
-<br/><br/>
-
-<img src="./specs.svg" alt="Specifications. Front end: React, JavaScript. Back end: Node.js, Express.js. Database: MongoDB. Data: Python, Pandas, NumPy. Problem solving: data structures and algorithms. Tooling: Git, GitHub." width="100%"/>
-
-<br/><br/>
-
-<img src="./architecture.svg" alt="A React client talks to a Node.js and Express API over HTTP and JSON. The API queries MongoDB. Python, Pandas and NumPy handle data analysis and scripting." width="100%"/>
+<img src="./terminal.svg" alt="Terminal running neofetch for Kushagra Goel. Role: Full Stack Developer. Stack: MongoDB, Express, React, Node.js. Languages: JavaScript, Python. Data: Pandas, NumPy. Tools: Git, GitHub." width="100%"/>
 
 <br/><br/>
 
@@ -34,4 +26,4 @@
 
 <br/><br/>
 
-<img src="./ticker.svg" alt="Thanks for visiting. Let's build something." width="100%"/>
+<img src="./ticker.svg" alt="Thanks for visiting." width="100%"/>
