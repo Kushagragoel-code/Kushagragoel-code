@@ -1,30 +1,30 @@
-<div align="center">
-  <img src="./banner.svg" alt="Kushagra Goel - Full Stack Developer | MERN, Python, DSA" width="100%"/>
-</div>
+<img src="./hero.svg" alt="Kushagra Goel. Full stack developer building web apps end to end. Core: MERN. Data: Python, Pandas, NumPy. Focus: DSA and competitive programming." width="100%"/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kushagra-goel-954a46380/">LinkedIn</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="mailto:kushagragoelgg2006@gmail.com">Email</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://www.codechef.com/users/kushagra_goel0">CodeChef</a>&nbsp;&nbsp;/&nbsp;&nbsp;<a href="https://codeforces.com/profile/Kushagra_goel">Codeforces</a>
+</p>
 
 <br/>
 
-<img src="./stats.svg" alt="600+ DSA problems solved. CodeChef 2 star. MERN as core stack, plus Python." width="100%"/>
+<img src="./terminal.svg" alt="Terminal running neofetch for Kushagra Goel. Role: Full Stack Developer. Stack: MongoDB, Express, React, Node.js. Languages: JavaScript, Python. Data: Pandas, NumPy. 600+ DSA problems solved. CodeChef 2 star. Codeforces: Kushagra_goel. Tools: Git, GitHub." width="100%"/>
 
-## About
+<br/><br/>
 
-Full stack developer working with the MERN stack and Python. I build web applications end to end and use Pandas and NumPy for data work. I also practice data structures and algorithms and compete on CodeChef and Codeforces.
+<img src="./specs.svg" alt="Specifications. Front end: React, JavaScript. Back end: Node.js, Express.js. Database: MongoDB. Data: Python, Pandas, NumPy. Problem solving: data structures and algorithms. Tooling: Git, GitHub." width="100%"/>
 
-## Tech stack
+<br/><br/>
 
-<img src="./stack.svg" alt="Tech stack. Full stack: MongoDB, Express.js, React, Node.js, JavaScript. Python and data: Python, Pandas, NumPy. Problem solving and tools: DSA, Git, GitHub." width="100%"/>
+<img src="./architecture.svg" alt="A React client talks to a Node.js and Express API over HTTP and JSON. The API queries MongoDB. Python, Pandas and NumPy handle data analysis and scripting." width="100%"/>
 
-## How I build
+<br/><br/>
 
-<img src="./flow.svg" alt="Architecture: React front end talks to a Node.js and Express API over HTTP and JSON. The API queries MongoDB. Python, Pandas and NumPy handle data analysis and scripting." width="100%"/>
+<img src="./telemetry.svg" alt="Live GitHub telemetry: contributions in the last 12 months, public repos, stars, current and best streak, weekly activity and top languages. Updated daily." width="100%"/>
 
-## Problem solving
+<br/><br/>
 
-- **600+** data structures and algorithms problems solved
-- **CodeChef 2★** · [kushagra_goel0](https://www.codechef.com/users/kushagra_goel0)
-- **Codeforces** · [Kushagra_goel](https://codeforces.com/profile/Kushagra_goel)
+<img src="./solving.svg" alt="600+ DSA problems solved. CodeChef: kushagra_goel0, 2 star. Codeforces: Kushagra_goel." width="100%"/>
 
-## Contributions
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kushagragoel-code/Kushagragoel-code/output/github-snake-dark.svg"/>
@@ -32,9 +32,6 @@ Full stack developer working with the MERN stack and Python. I build web applica
   <img alt="Contribution graph" src="https://raw.githubusercontent.com/Kushagragoel-code/Kushagragoel-code/output/github-snake-dark.svg" width="100%"/>
 </picture>
 
-## Contact
+<br/><br/>
 
-<a href="https://www.linkedin.com/in/kushagra-goel-954a46380/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:kushagragoelgg2006@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.codechef.com/users/kushagra_goel0"><img src="https://img.shields.io/badge/CodeChef-161b22?style=flat-square&logo=codechef&logoColor=white" alt="CodeChef"/></a>
-<a href="https://codeforces.com/profile/Kushagra_goel"><img src="https://img.shields.io/badge/Codeforces-161b22?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces"/></a>
+<img src="./ticker.svg" alt="Thanks for visiting. Let's build something." width="100%"/>
